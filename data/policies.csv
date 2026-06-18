@@ -1,0 +1,4 @@
+policy_id,policyholder_id,policy_type,premium_amount,status
+P101,1001,Health,5000,Active
+P102,1002,Vehicle,7000,Active
+P103,1003,Life,10000,Active

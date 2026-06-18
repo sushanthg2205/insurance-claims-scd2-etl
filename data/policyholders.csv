@@ -1,0 +1,5 @@
+policyholder_id,name,city,phone,marital_status,email
+1001,Rahul,Pune,9876543210,Married,rahul@gmail.com
+1002,Anjali,Bangalore,9123456780,Married,anjali@gmail.com
+1003,Vikram,Chennai,9988776655,Single,vikram@gmail.com
+1004,Sneha,Mumbai,9871234567,Single,sneha@gmail.com
